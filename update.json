@@ -1,0 +1,8 @@
+{
+  "versionCode": 6,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/soufazri-wq/certificate-maker/releases/latest/download/Certificates.apk",
+  "notes": "أُضيف فحص التحديثات داخل البرنامج: تحميل وتثبيت النسخة الجديدة من داخله مع خط تقدم واستئناف والتحقق من البصمة، وزر فحص يدوي في تبويب «جماعية وحفظ».",
+  "apkSize": 1628928,
+  "apkSha256": "b1cc053fb1a452140cb27c8ae5da2859b6fa853436a95077a971eb8783303bd1"
+}
