@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
+  "versionCode": 8,
+  "versionName": "2.6",
   "apkUrl": "https://github.com/soufazri-wq/certificate-maker/releases/latest/download/Certificates.apk",
-  "notes": "بطاقة التحديث لا تخفي الزرين مهما طالت الملاحظات.",
-  "apkSize": 1628928,
-  "apkSha256": "16518abb8b06b22b553d10611471642e86dfef2bc3638092e85f5b4643e02eda"
+  "notes": "المحتوى الجديد يدخل من الداخل دون تثبيت.",
+  "apkSize": 1641216,
+  "apkSha256": "03c75600ab0ca20dbbe22ba0e0abdf23ec6b9b20454f5b9a53e2422e85ea81e4"
 }
